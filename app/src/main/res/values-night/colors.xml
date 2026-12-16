@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fixed Brand Palette (Dark) -->
+    <color name="widget_bg">#141D2E</color>
+    <color name="widget_card_bg">#1E293B</color>
+    <color name="widget_text">#F1F5F9</color>
+    <color name="widget_muted">#94A3B8</color>
+    <color name="widget_pill_blue_bg">#1E3A5F</color>
+    <color name="widget_pill_blue_fg">#93C5FD</color>
+    <color name="widget_pill_gray_bg">#27354D</color>
+    <color name="widget_pill_gray_fg">#CBD5E1</color>
+    <color name="widget_refresh_tint">#93C5FD</color>
+
+    <!-- Dynamic Color Dark Fallback for Android 8-11 (API < 31) -->
+    <color name="widget_dyn_bg">#141D2E</color>
+    <color name="widget_dyn_card_bg">#1E293B</color>
+    <color name="widget_dyn_text">#F1F5F9</color>
+    <color name="widget_dyn_muted">#94A3B8</color>
+    <color name="widget_dyn_accent">#93C5FD</color>
+    <color name="widget_dyn_pill_soft_bg">#1E3A5F</color>
+    <color name="widget_dyn_pill_soft_fg">#93C5FD</color>
+    <color name="widget_dyn_pill_neu_bg">#27354D</color>
+    <color name="widget_dyn_pill_neu_fg">#CBD5E1</color>
+    <color name="widget_dyn_next_bg">#0D2B64</color>
+    <color name="widget_dyn_next_text">#F1F5F9</color>
+    <color name="widget_dyn_next_muted">#B8D9F5</color>
+    <color name="widget_dyn_next_sub">#93C5FD</color>
+
+    <color name="app_bg">#0F172A</color>
+    <color name="app_surface">#1E293B</color>
+    <color name="widget_bar_future">#4E6582</color>
+    <color name="widget_dyn_bar_future">#4E6582</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ Material You Dynamic Color (Light Mode — adapts automatically to wallpaper!) -->
+    <color name="widget_dyn_bg">@android:color/system_neutral2_50</color>
+    <color name="widget_dyn_card_bg">@android:color/system_neutral1_10</color>
+    <color name="widget_dyn_text">@android:color/system_neutral1_900</color>
+    <color name="widget_dyn_muted">@android:color/system_neutral2_600</color>
+    <color name="widget_dyn_accent">@android:color/system_accent1_600</color>
+    <color name="widget_dyn_pill_soft_bg">@android:color/system_accent1_100</color>
+    <color name="widget_dyn_pill_soft_fg">@android:color/system_accent1_800</color>
+    <color name="widget_dyn_pill_neu_bg">@android:color/system_neutral2_100</color>
+    <color name="widget_dyn_pill_neu_fg">@android:color/system_neutral2_700</color>
+    <color name="widget_dyn_next_bg">@android:color/system_accent1_700</color>
+    <color name="widget_dyn_next_text">@android:color/system_neutral1_10</color>
+    <color name="widget_dyn_next_muted">@android:color/system_accent1_100</color>
+    <color name="widget_dyn_next_sub">@android:color/system_accent1_200</color>
+    <color name="widget_dyn_bar_future">@android:color/system_accent1_300</color>
+</resources>

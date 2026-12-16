@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="otc_brand">#144699</color>
+    <color name="otc_brand_logo">#104499</color>
+    <color name="otc_brand_dark">#0D2B64</color>
+    <color name="otc_sky">#5EB3E4</color>
+    <color name="otc_lime">#D8F54A</color>
+    <color name="otc_lime_text">#0D2B64</color>
+    <color name="otc_green">#16A34A</color>
+    <color name="otc_red">#EF4444</color>
+
+    <!-- Fixed Brand Palette (Light) -->
+    <color name="widget_bg">#EEF7FC</color>
+    <color name="widget_card_bg">#FFFFFF</color>
+    <color name="widget_text">#0F1E36</color>
+    <color name="widget_muted">#64748B</color>
+    <color name="widget_pill_blue_bg">#E1EFFA</color>
+    <color name="widget_pill_blue_fg">#144699</color>
+    <color name="widget_pill_gray_bg">#E9EFF7</color>
+    <color name="widget_pill_gray_fg">#334155</color>
+    <color name="widget_refresh_tint">#144699</color>
+
+    <!-- Dynamic Color Fallback for Android 8-11 (API < 31) -->
+    <color name="widget_dyn_bg">#EEF7FC</color>
+    <color name="widget_dyn_card_bg">#FFFFFF</color>
+    <color name="widget_dyn_text">#0F1E36</color>
+    <color name="widget_dyn_muted">#64748B</color>
+    <color name="widget_dyn_accent">#144699</color>
+    <color name="widget_dyn_pill_soft_bg">#E1EFFA</color>
+    <color name="widget_dyn_pill_soft_fg">#144699</color>
+    <color name="widget_dyn_pill_neu_bg">#E9EFF7</color>
+    <color name="widget_dyn_pill_neu_fg">#334155</color>
+    <color name="widget_dyn_next_bg">#144699</color>
+    <color name="widget_dyn_next_text">#FFFFFF</color>
+    <color name="widget_dyn_next_muted">#B8D9F5</color>
+    <color name="widget_dyn_next_sub">#93C5FD</color>
+
+    <color name="app_bg">#F6F9FC</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="widget_bar_future">#93C5FD</color>
+    <color name="widget_dyn_bar_future">#93C5FD</color>
+</resources>

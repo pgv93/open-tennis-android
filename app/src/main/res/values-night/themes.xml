@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OpenTennis" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/otc_sky</item>
+        <item name="colorOnPrimary">#0F1E36</item>
+        <item name="android:statusBarColor">@color/app_bg</item>
+        <item name="android:navigationBarColor">@color/app_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

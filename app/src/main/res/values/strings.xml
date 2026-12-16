@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Open Tennis</string>
+    <string name="widget_schedule_label">Open Tennis · Расписание (4×2)</string>
+    <string name="widget_schedule_desc">Ближайшие тренировки, часы, прибыль и контроль абонементов</string>
+    <string name="widget_next_label">Open Tennis · Ближайшая (2×2)</string>
+    <string name="widget_next_desc">Компактная карточка ближайшей тренировки</string>
+    <string name="widget_config_title">Настройка виджета</string>
+    <string name="shortcut_widget_short">Виджет</string>
+    <string name="shortcut_widget_long">Настроить токен виджета</string>
+</resources>
